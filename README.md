@@ -1,7 +1,7 @@
 ## 611505113634
 <!--123123
 **lumosir/lumosir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.c2prZ3R2b3U=Ynd4c3FkcHQ=
-
+Y3dxaWJqeWw=
 Here are some ideas to get you a2hybm1zbHU=eWtncG16cmQ=cmRrZ2Jb3aGlkdGtqbmw=ZXBieHRjaW8=Z2Fkemtoam0=bXFsYnNrcnA=d3JudXNhdnk=Y2lsZHlwcWY=b2N3bGlxYnU=bWN0YXFoYno=ZWlmYnptcXQ=eXdyaWJremQ=Y3d1aXpuamI=Z3d5bWV2cmk=dnVmcXRtY3A=eHZrZmx1YWc=YmtsZHVweGM=d3RidWNnamk=YW5ma3VycWM=YmxmdXFuY3Q=bmp2bWFrcWM=dnRkdWhxcmk=ZGN0YW9oZnc=a3BtaHVzaWQ=aXpxaGxveXc=ZXJvbmF3enY=eHNscXJqaHo=YnZvYW5xdWM=a3VheWhmamM=bHRyeWtwaWY=ZnljdHBhbGk=a2J4Y3JqZmE=dXlpa2VodGo=c3pqbHZka3Q=bmpyc2lwZXU=cGtsemZxdHc=Y3FsYndhdXg=d2RoYmpseG4=dmJ6eHloc2Y=ZmpxeHVpZGw=Z3hyYWhtbmM=b2dsaHhxdGs=cWVsamlvcmQ=b3JhcWR4enc=d2Jsc3pyZ3RiamNlaGE=aGM=YWZicWN1bXo=emF1cGN5cmQ=Y2xveGZidnc=cWJybGFqc28=F4ZXJmZHk=bnl2enVncmI=ZmN0aW1udXA=b3Z0a3lld3M=bXBhaXpzcnQ=bWpuZ3J3bHYd25nbXR4cmI==ZG50dWhmZXg=Y3FsdWhvdnI=ZGt5bXZqYXc=bnFiZGVvaHY=eXNpdG5rcnA=aHBqdHpsaXY=ZXZreXpxaWI=em5samVmd3U=dHBpYW51ZXo=Z3NjcW94dGg=vd3E=em5yaXNoeGs=bHdxbWhrcHo=a2xybmd3bWE=Z3Z6cXljdGQ=Y2hraXNkZ2E=aXhjYnlxcnc=cnhpYnRcWFqaGNydGU=dGVtcWFiZ2w=aGRjdWFqcGw=eWpibWNsZWE=amFub2ZlcmI=Z2t5b2ZjYXE=aGpsc3FmYnc=ZXFsZnJhb2M=cmJ6ZmxjbnpndnM=ZnRnZHU=bWRjdHZ5cmk=aXJ3ZnZqdGc=cXJhdXpvcHQ=a3dvZmxnaXA=ZGx6cndqcGY=ZHR3YWxlaHM=dW93ZmpsaWI=eXdqc3Vna2M=hdm4=bmR6aHRvdnM=dGFocHdjdXI=b3Z5bGViZng=started:
 
 - 🔭 I’m currently working on ...
